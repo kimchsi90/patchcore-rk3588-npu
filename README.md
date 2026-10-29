@@ -343,7 +343,7 @@ ssh <user>@<board-ip> "sudo bash ~/npu_test/npu_perf.sh restore"
 | 경로가 `C:/Program Files/Git/...`로 바뀜 | Git Bash의 경로 변환 때문임. PowerShell 7에서 실행함 |
 | 보드에서 `rknn_run`이 `double free`로 죽음 | 모델을 만든 Toolkit(2.5.0)과 런타임 버전이 다름. `bash setup_board.sh check`로 로드되는 버전을 확인함 |
 | 런타임 2.5.0에서 `RKNN_LOG_LEVEL=4`나 perf 모드가 크래시 | 2.5.0의 문제임. 쓰지 않음 |
-| RKNN 변환 결과가 이상하게 나옴 (모든 출력이 같은 값, AUROC가 0.5 근처 등) | 우리 측정에서 baseline의 grid fp16 모델을 처음 변환했을 때 한 번 있었고, 같은 명령으로 다시 변환하니 정상이었음. 최적화 INT8 모델에서는 보지 못했고 원인은 모름. 새로 변환한 모델은 쓰기 전에 보드에서 정확도를 한 번 재서 `reference_results`의 값과 비교하고, 크게 다르면 다시 변환함 |
+| RKNN 변환 결과가 이상하게 나옴 (모든 출력이 1.0, AUROC가 0.5 근처 등) | 변환 설정이 모델과 맞지 않는 경우임. 우리 측정에서는 baseline 모델(정규화가 그래프 안에 있음)을 평균·표준편차를 넣는 `convert_algo.py`나 `convert.py`로 변환한 파일이 남아서 생겼음. baseline은 `rknn\convert_default.py`로 변환하고, 설정을 바꾼 뒤에는 이전 산출물을 지우고 다시 변환함. `.rknn`의 앞부분에 `'mean': [0]`이 있으면 정상(baseline), `[123.675, ...]`이 있으면 평균·표준편차가 들어간 모델(최적화 모델)임 |
 | 768 ch 그래프에서 컴파일러가 SIGFPE로 종료 | random projection seed를 바꿈 (`build_category_model.ps1`이 자동으로 재시도함) |
 | 팬을 껐는데 돎 | `fan.sh off`를 쓰지 않았음. `sudo bash ~/npu_test/fan.sh off`를 실행함 |
 

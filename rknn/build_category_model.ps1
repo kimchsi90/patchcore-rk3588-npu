@@ -1,6 +1,7 @@
 # Build the optimized model of the final design for MVTec categories: input 224, 384 ch projection (dimension reduction), projection moved in front
 # of the layer3 upsample, kNN Conv split into 2^L Convs + Max tree, host-side channel maximum, INT8 with the chosen quantization algorithm.
 # Usage: pwsh build_category_model.ps1 -Ratio 0.01 -CategoryList "bottle,cable" [-K 420] [-Algo mmse|normal|kl_divergence] [-MaxParallel 4]
+# -K is the largest channel count the NPU hands to the CPU (smaller = more Max levels on the NPU). -K 0 builds the plain graph without the Conv split.
 # Needs: work\<cat>_224 from export\prep_data.py (or prep_loco.py), the backbone ONNX (exported here when missing), a GPU for the coreset (k-center greedy).
 # -Algo normal converts in about 35 s, mmse takes about 40 to 55 minutes per category (final results use mmse).
 # Output: work\<cat>_224\fused_random384_c<Ratio>[_sN]_rmax_pf_c<K>r_int8_<Algo>.rknn ; the seeds that converted are listed in results\head_seeds_random384_224_r<Ratio>.csv
@@ -37,7 +38,8 @@ foreach ($c in $cats) {
   foreach ($seed in 1..6) {
     $suffix = if ($seed -eq 1) { '' } else { "_s$seed" }
     $tag = "random384_c${Ratio}$suffix"
-    $out = "$w\fused_${tag}_rmax_pf_c${K}r_int8_${Algo}.rknn"
+    $stem = if ($K -eq 0) { "fused_${tag}_rmax_pf" } else { "fused_${tag}_rmax_pf_c${K}r" }
+    $out = "$w\${stem}_int8_${Algo}.rknn"
     if (Test-Path $out) { Write-Output "${c}: already converted ($tag)"; $done = $true; break }
     $fused = "$w\fused_$tag.onnx"
     if (-not (Test-Path $fused)) {
@@ -50,11 +52,14 @@ foreach ($c in $cats) {
     $rm = "$w\fused_${tag}_rmax.onnx"; $pf = "$w\fused_${tag}_rmax_pf.onnx"; $tree = "$w\fused_${tag}_rmax_pf_c${K}.onnx"; $raw = "$w\fused_${tag}_rmax_pf_c${K}r.onnx"
     if (-not (Test-Path $rm)) { & $py -I -W ignore @@ROOT_WIN@@\export\rewrite_knn_reduce.py $fused $rm 2>&1 | Out-Null }
     if (-not (Test-Path $pf)) { & $py -I -W ignore @@ROOT_WIN@@\export\rewrite_proj_first.py $rm $pf 2>&1 | Out-Null }
-    if (-not (Test-Path $tree)) { & $py -I -W ignore @@ROOT_WIN@@\export\rewrite_max_tree.py $pf $tree $K conv 2>&1 | Out-Null }
-    if (-not (Test-Path $raw)) { & $py -I -W ignore @@ROOT_WIN@@\export\rewrite_raw_out.py $tree $raw 2>&1 | Out-Null }
+    if ($K -eq 0) { $raw = $pf }
+    else {
+      if (-not (Test-Path $tree)) { & $py -I -W ignore @@ROOT_WIN@@\export\rewrite_max_tree.py $pf $tree $K conv 2>&1 | Out-Null }
+      if (-not (Test-Path $raw)) { & $py -I -W ignore @@ROOT_WIN@@\export\rewrite_raw_out.py $tree $raw 2>&1 | Out-Null }
+    }
     if (-not (Test-Path $raw)) { Write-Output "$c seed ${seed}: graph rewrite failed"; continue }
     $t0 = Get-Date
-    $log = wsl -d Ubuntu -e $rp -I @@ROOT_WSL@@/rknn/convert_algo.py "$wsl/fused_${tag}_rmax_pf_c${K}r.onnx" "$wsl/fused_${tag}_rmax_pf_c${K}r_int8_${Algo}.rknn" int8 "$wsl/calib.txt" $Algo 2>&1
+    $log = wsl -d Ubuntu -e $rp -I @@ROOT_WSL@@/rknn/convert_algo.py "$wsl/$(Split-Path $raw -Leaf)" "$wsl/${stem}_int8_${Algo}.rknn" int8 "$wsl/calib.txt" $Algo 2>&1
     if (Test-Path $out) { "$c,$seed,$tag" | Add-Content $csv; "${c}: converted ({0:N0} s, {1:N1} MB, tag $tag)" -f ((Get-Date) - $t0).TotalSeconds, ((Get-Item $out).Length / 1MB); $done = $true; break }
     Write-Output "$c seed ${seed}: CONVERSION FAILED -> " + (($log | Where-Object { $_ -and $_ -notmatch 'onnxruntime|device_discovery' } | Select-Object -Last 2) -join ' | ')
   }

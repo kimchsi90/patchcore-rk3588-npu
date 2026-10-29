@@ -14,6 +14,20 @@
 
 <br>
 
+## 결과만 빠르게 보기
+
+실행하지 않아도 아래에서 결과를 볼 수 있음.
+
+- [docs/NPU_REPORT_KR.md](docs/NPU_REPORT_KR.md): 결과 보고서. 맨 앞의 핵심 결론만 보면 됨.
+
+- [docs/PER_CATEGORY_KR.md](docs/PER_CATEGORY_KR.md): 카테고리 20개의 속도와 정확도를 baseline과 나란히 놓은 표.
+
+- [reference_results/](reference_results/): 측정 원본 CSV와 로그. 요약은 `summary_final.csv`, 카테고리별 `Conv` 분할은 `autotune_best.csv`임.
+
+- 보드가 있으면 [4장](#4-보드-준비와-빠른-검증)의 빠른 검증(몇 분)으로 bottle 최적화 모델의 처리량을 직접 확인할 수 있음.
+
+<br>
+
 ## 목차
 
 1. [폴더 구성](#1-폴더-구성)
@@ -210,9 +224,27 @@ baseline의 속도(이미지당 지연)는 `board\run_full_default2.ps1`에서 `
 
 - `-Algo mmse`는 카테고리마다 오래 걸리므로 `-MaxParallel 4`로 병렬 실행함. 메모리를 많이 쓰므로 PC 메모리와 WSL 메모리를 확인함.
 
-- 카테고리마다 최적의 `Conv` 분할 단계 수(`-K`)가 다름. `-K 275`, `-K 420`, `-K 550`으로 각각 빌드해서 `tools\c_bench.ps1`로 재고 가장 빠른 것을 고름. 기본 구조(분할 없음)가 더 빠른 카테고리도 있음 (보고서 부록 E). 우리가 쓴 자동 측정 스크립트는 `board\run_autotune.ps1`임.
+- 카테고리마다 최적의 `Conv` 분할 단계 수(`-K`)가 다름. 아래 "최종 모델 만들기"의 스크립트가 우리 측정값을 쓰고, 자신의 보드에서 다시 고르려면 `-K 275`, `-K 420`, `-K 550`, `-K 0`(분할 없음)으로 각각 빌드해서 `tools\c_bench.ps1`로 재고 가장 빠른 것을 고름.
 
 - 우리 측정값은 `reference_results\`에 있음 (`summary_final.csv`, `autotune_best.csv`, `final_models.csv` 등).
+
+### 최종 모델 만들기
+
+보고서의 최종 구성(입력 224, projection 384 ch, coreset 1%, INT8, 카테고리별 `Conv` 분할)의 모델을 20개 카테고리에 대해 만드는 방법임. 실험을 다시 할 필요는 없음. 실험 결과와 선택 이유는 보고서에 있음.
+
+```powershell
+# 5-2의 데이터 준비를 카테고리마다 먼저 해 둠 (prep_data.py, LOCO는 prep_loco.py)
+pwsh rknn\build_final_models.ps1                                    # 20개 카테고리, mmse, 카테고리당 40~55분
+pwsh rknn\build_final_models.ps1 -CategoryList "bottle,cable" -Algo normal   # 일부만, 빠른 확인 (카테고리당 약 35초)
+```
+
+- 카테고리별 `Conv` 분할(K)은 `reference_results\autotune_best.csv`에서 읽음. metal_nut와 toothbrush는 분할하지 않는 쪽(`pf`)이 빨라서 `-K 0`으로 빌드함.
+
+- 결과 모델은 `work\<카테고리>_224\`에 생김. 분할한 모델은 `..._rmax_pf_c<K>r_int8_<알고리즘>.rknn`, 분할하지 않은 모델은 `..._rmax_pf_int8_<알고리즘>.rknn`임.
+
+- 보드 평가는 5-7의 명령을 그대로 쓰되, 분할하지 않은 모델(metal_nut, toothbrush)은 `-RawMax`를 빼고 `-Suffix _rmax_pf_int8_<알고리즘>.rknn`을 줌.
+
+- 정확도가 CPU 기준보다 크게 떨어지는 카테고리(예: screw_bag)는 `-Algo normal`로도 빌드해서 두 모델의 정확도를 비교함 (7장).
 
 <br>
 

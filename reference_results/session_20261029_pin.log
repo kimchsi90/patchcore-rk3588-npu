@@ -1,0 +1,33 @@
+15:00:48 session start
+15:01:34 P bottle pin ondemand r1 gov=ondemand fps=200.3 npu_min=1000 ddr_min=2112 tmax=59C gpio_max=0 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:02:19 P bottle pin perf r1 gov=performance fps=203.5 npu_min=1000 ddr_min=2112 tmax=64C gpio_max=0 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:03:10 P bottle pin ondemand r2 gov=ondemand fps=201.3 npu_min=1000 ddr_min=2112 tmax=62C gpio_max=0 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:03:56 P bottle pin perf r2 gov=performance fps=203.8 npu_min=1000 ddr_min=2112 tmax=66C gpio_max=0 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:04:47 P bottle pin ondemand r3 gov=ondemand fps=201.6 npu_min=1000 ddr_min=2112 tmax=63C gpio_max=0 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:05:37 P bottle pin perf r3 gov=performance fps=204.0 npu_min=1000 ddr_min=2112 tmax=66C gpio_max=0 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:06:29 P pill pin ondemand r1 gov=ondemand fps=197.4 npu_min=1000 ddr_min=2112 tmax=63C gpio_max=0 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:07:21 P pill pin perf r1 gov=performance fps=200.5 npu_min=1000 ddr_min=2112 tmax=67C gpio_max=0 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:08:13 P pill pin ondemand r2 gov=ondemand fps=196.3 npu_min=1000 ddr_min=2112 tmax=62C gpio_max=0 n=91 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:09:04 P pill pin perf r2 gov=performance fps=200.4 npu_min=1000 ddr_min=2112 tmax=68C gpio_max=0 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:09:56 P pill pin ondemand r3 gov=ondemand fps=196.6 npu_min=1000 ddr_min=2112 tmax=63C gpio_max=0 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:10:42 P pill pin perf r3 gov=performance fps=200.4 npu_min=1000 ddr_min=2112 tmax=67C gpio_max=0 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:11:34 P tile pin ondemand r1 gov=ondemand fps=198.9 npu_min=1000 ddr_min=2112 tmax=63C gpio_max=0 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:12:25 P tile pin perf r1 gov=performance fps=202.1 npu_min=1000 ddr_min=2112 tmax=69C gpio_max=0 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:13:17 P tile pin ondemand r2 gov=ondemand fps=198.0 npu_min=1000 ddr_min=2112 tmax=63C gpio_max=0 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:14:03 P tile pin perf r2 gov=performance fps=202.0 npu_min=1000 ddr_min=2112 tmax=68C gpio_max=0 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:14:54 P tile pin ondemand r3 gov=ondemand fps=198.3 npu_min=1000 ddr_min=2112 tmax=64C gpio_max=0 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:15:45 P tile pin perf r3 gov=performance fps=202.3 npu_min=1000 ddr_min=2112 tmax=68C gpio_max=0 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:16:40 P breakfast_box pin ondemand r1 gov=ondemand fps=186.6 npu_min=1000 ddr_min=2112 tmax=73C gpio_max=0 n=95 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:17:33 P breakfast_box pin perf r1 gov=performance fps=191.2 npu_min=1000 ddr_min=2112 tmax=74C gpio_max=0 n=93 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:18:28 P breakfast_box pin ondemand r2 gov=ondemand fps=186.3 npu_min=1000 ddr_min=2112 tmax=73C gpio_max=0 n=96 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:19:22 P breakfast_box pin perf r2 gov=performance fps=190.9 npu_min=1000 ddr_min=2112 tmax=74C gpio_max=0 n=93 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:20:16 P breakfast_box pin ondemand r3 gov=ondemand fps=186.6 npu_min=1000 ddr_min=2112 tmax=73C gpio_max=0 n=95 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:21:10 P breakfast_box pin perf r3 gov=performance fps=191.1 npu_min=1000 ddr_min=2112 tmax=74C gpio_max=0 n=93 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:22:01 P capsule pin ondemand r1 gov=ondemand fps=200.9 npu_min=1000 ddr_min=2112 tmax=69C gpio_max=0 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:22:51 P capsule pin perf r1 gov=performance fps=203.2 npu_min=1000 ddr_min=2112 tmax=69C gpio_max=0 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:23:42 P capsule pin ondemand r2 gov=ondemand fps=200.8 npu_min=1000 ddr_min=2112 tmax=66C gpio_max=0 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:24:33 P capsule pin perf r2 gov=performance fps=203.2 npu_min=1000 ddr_min=2112 tmax=69C gpio_max=0 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:25:24 P capsule pin ondemand r3 gov=ondemand fps=201.3 npu_min=1000 ddr_min=2112 tmax=66C gpio_max=0 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+15:26:15 P capsule pin perf r3 gov=performance fps=203.0 npu_min=1000 ddr_min=2112 tmax=69C gpio_max=0 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+15:26:15 all measurements done
+15:26:15 session ended, fan off, governors restored

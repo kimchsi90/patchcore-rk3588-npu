@@ -1,0 +1,9 @@
+work/
+datasets/
+*.onnx
+*.rknn.tmp
+__pycache__/
+*.pyc
+.npu_config.json
+results/*
+!results/.gitkeep

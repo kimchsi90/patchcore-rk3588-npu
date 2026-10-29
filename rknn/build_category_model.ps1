@@ -1,0 +1,62 @@
+# Build the optimized model of the final design for MVTec categories: input 224, 384 ch projection (dimension reduction), projection moved in front
+# of the layer3 upsample, kNN Conv split into 2^L Convs + Max tree, host-side channel maximum, INT8 with the chosen quantization algorithm.
+# Usage: pwsh build_category_model.ps1 -Ratio 0.01 -CategoryList "bottle,cable" [-K 420] [-Algo mmse|normal|kl_divergence] [-MaxParallel 4]
+# Needs: work\<cat>_224 from export\prep_data.py (or prep_loco.py), the backbone ONNX (exported here when missing), a GPU for the coreset (k-center greedy).
+# -Algo normal converts in about 35 s, mmse takes about 40 to 55 minutes per category (final results use mmse).
+# Output: work\<cat>_224\fused_random384_c<Ratio>[_sN]_rmax_pf_c<K>r_int8_<Algo>.rknn ; the seeds that converted are listed in results\head_seeds_random384_224_r<Ratio>.csv
+# A seed is retried with the next one when the RKNN compiler fails (SIGFPE on some weight combinations), as in rknn\run_variant.ps1.
+param([double]$Ratio, [string]$CategoryList, [int]$K = 420, [int]$MaxParallel = 4, [ValidateSet('normal', 'mmse', 'kl_divergence')][string]$Algo = 'mmse', [switch]$Child)
+$py = '@@PC_PYTHON@@'
+$rp = '@@WSL_RKNN_PYTHON@@'
+$bb = '@@ROOT_WIN@@\work\backbones\wide_resnet50_2_224.onnx'
+if (-not (Test-Path $bb)) {
+  New-Item -ItemType Directory -Force (Split-Path $bb) | Out-Null
+  & $py -I -W ignore @@ROOT_WIN@@\export\export_backbone.py wide_resnet50_2 224 $bb 2>&1 | Out-Null
+  if (-not (Test-Path $bb)) { throw "backbone export failed: $bb" }
+}
+$csv = "@@ROOT_WIN@@\results\head_seeds_random384_224_r$Ratio.csv"
+$loco = 'breakfast_box', 'juice_bottle', 'pushpins', 'screw_bag', 'splicing_connectors'
+$cats = $CategoryList -split ','
+if (-not $Child -and $cats.Count -gt 1) {
+  $running = @()
+  foreach ($c in $cats) {
+    while (@($running | Where-Object { -not $_.HasExited }).Count -ge $MaxParallel) { Start-Sleep -Seconds 30 }
+    $running += Start-Process pwsh -ArgumentList '-NoProfile', '-File', $PSCommandPath, '-Ratio', $Ratio, '-CategoryList', $c, '-K', $K, '-Algo', $Algo, '-Child' -WindowStyle Hidden -PassThru -RedirectStandardOutput "@@ROOT_WIN@@\work\ratio_${Ratio}_$c.log"
+    Write-Output "$(Get-Date -f T) started ratio $Ratio $c"
+    Start-Sleep -Seconds 20
+  }
+  $running | Wait-Process
+  return
+}
+if (-not (Test-Path $csv)) { 'category,seed,tag' | Set-Content $csv }
+$env:NPU_SIZE = '224'; $env:NPU_DIR_SUFFIX = '_224'; $env:NPU_BACKBONE_ONNX = $bb
+foreach ($c in $cats) {
+  $env:DATASET_ROOT = if ($loco -contains $c) { '@@ROOT_WIN@@\datasets\mvtec_loco' } else { '@@ROOT_WIN@@\datasets\mvtec_ad' }
+  $w = "@@ROOT_WIN@@\work\${c}_224"; $wsl = "@@ROOT_WSL@@/work/${c}_224"
+  $done = $false
+  foreach ($seed in 1..6) {
+    $suffix = if ($seed -eq 1) { '' } else { "_s$seed" }
+    $tag = "random384_c${Ratio}$suffix"
+    $out = "$w\fused_${tag}_rmax_pf_c${K}r_int8_${Algo}.rknn"
+    if (Test-Path $out) { Write-Output "${c}: already converted ($tag)"; $done = $true; break }
+    $fused = "$w\fused_$tag.onnx"
+    if (-not (Test-Path $fused)) {
+      $env:HEAD_SEED = "$seed"
+      & $py -W ignore @@ROOT_WIN@@\export\make_knn_head.py 384 $Ratio random $c 2>&1 | Out-Null
+      Remove-Item Env:\HEAD_SEED
+      & $py -I -W ignore @@ROOT_WIN@@\export\make_fused.py $tag $c 2>&1 | Out-Null
+    }
+    if (-not (Test-Path $fused)) { Write-Output "$c seed ${seed}: fused onnx missing"; continue }
+    $rm = "$w\fused_${tag}_rmax.onnx"; $pf = "$w\fused_${tag}_rmax_pf.onnx"; $tree = "$w\fused_${tag}_rmax_pf_c${K}.onnx"; $raw = "$w\fused_${tag}_rmax_pf_c${K}r.onnx"
+    if (-not (Test-Path $rm)) { & $py -I -W ignore @@ROOT_WIN@@\export\rewrite_knn_reduce.py $fused $rm 2>&1 | Out-Null }
+    if (-not (Test-Path $pf)) { & $py -I -W ignore @@ROOT_WIN@@\export\rewrite_proj_first.py $rm $pf 2>&1 | Out-Null }
+    if (-not (Test-Path $tree)) { & $py -I -W ignore @@ROOT_WIN@@\export\rewrite_max_tree.py $pf $tree $K conv 2>&1 | Out-Null }
+    if (-not (Test-Path $raw)) { & $py -I -W ignore @@ROOT_WIN@@\export\rewrite_raw_out.py $tree $raw 2>&1 | Out-Null }
+    if (-not (Test-Path $raw)) { Write-Output "$c seed ${seed}: graph rewrite failed"; continue }
+    $t0 = Get-Date
+    $log = wsl -d Ubuntu -e $rp -I @@ROOT_WSL@@/rknn/convert_algo.py "$wsl/fused_${tag}_rmax_pf_c${K}r.onnx" "$wsl/fused_${tag}_rmax_pf_c${K}r_int8_${Algo}.rknn" int8 "$wsl/calib.txt" $Algo 2>&1
+    if (Test-Path $out) { "$c,$seed,$tag" | Add-Content $csv; "${c}: converted ({0:N0} s, {1:N1} MB, tag $tag)" -f ((Get-Date) - $t0).TotalSeconds, ((Get-Item $out).Length / 1MB); $done = $true; break }
+    Write-Output "$c seed ${seed}: CONVERSION FAILED -> " + (($log | Where-Object { $_ -and $_ -notmatch 'onnxruntime|device_discovery' } | Select-Object -Last 2) -join ' | ')
+  }
+  if (-not $done) { Write-Output "${c}: NO CONVERTIBLE SEED" }
+}

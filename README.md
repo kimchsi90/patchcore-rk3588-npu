@@ -12,6 +12,8 @@
 
 </div>
 
+<br>
+
 ## 목차
 
 1. [폴더 구성](#1-폴더-구성)
@@ -36,6 +38,8 @@
 
 11. [검증 상태](#11-검증-상태)
 
+<br>
+
 ## 1. 폴더 구성
 
 <div align="center">
@@ -54,6 +58,8 @@
 | `docs/` | 결과 보고서와 조사 문서 |
 
 </div>
+
+<br>
 
 ## 2. 준비물
 
@@ -101,6 +107,8 @@ uv pip install --python ~/venvs/rknn/bin/python <rknn_toolkit2-2.5.0 wheel>
 
 - MVTec LOCO AD: [MVTec 사이트](https://www.mvtec.com/company/research/datasets/mvtec-loco)에서 직접 내려받아 `datasets\mvtec_loco\<카테고리>`에 풀음. 구조적 결함만 씀.
 
+<br>
+
 ## 3. 저장소 설정
 
 스크립트에는 경로와 보드 주소 자리에 `@@TOKEN@@` 표시가 들어 있음. 한 번 실행해서 자신의 값으로 바꿈. PowerShell 7에서 실행하며 Git Bash에서는 경로가 바뀌므로 쓰지 않음.
@@ -118,6 +126,8 @@ pwsh tools\check_config.ps1      # 표시가 남은 파일이 없어야 함
 
 - 이후 모든 명령은 저장소 폴더에서 실행함. 한국어 Windows에서는 Python 출력 인코딩 오류를 막으려고 먼저 `$env:PYTHONUTF8 = '1'`을 설정함.
 
+<br>
+
 ## 4. 보드 준비와 빠른 검증
 
 ```powershell
@@ -130,6 +140,8 @@ pwsh tools\quick_test.ps1        # 번들 bottle 모델로 처리량 측정
 ```
 
 `quick_test.ps1`의 마지막 줄에 `fps=`가 출력되면 정상임. 우리 보드에서는 약 200 FPS였음 (CPU governor `ondemand`, 팬 없음, 몇 초만 실행하므로 팬은 필요 없음).
+
+<br>
 
 ## 5. 따라 하기: 카테고리 하나 (bottle)
 
@@ -180,6 +192,8 @@ pwsh tools\c_bench.ps1 -Model work\bottle_224\fused_random384_c0.01_rmax_pf_c420
 
 baseline의 속도(이미지당 지연)는 `board\run_full_default2.ps1`에서 `-AccuracyOnly`를 빼고 실행하면 `results\mvtec_speed.csv`에 쌓임. 이때 NPU와 DDR 주파수를 고정하고 팬을 켜므로 8장의 준비가 먼저 필요함.
 
+<br>
+
 ## 6. 전체 카테고리 재현
 
 ### 카테고리 목록
@@ -199,6 +213,8 @@ baseline의 속도(이미지당 지연)는 `board\run_full_default2.ps1`에서 `
 - 카테고리마다 최적의 `Conv` 분할 단계 수(`-K`)가 다름. `-K 275`, `-K 420`, `-K 550`으로 각각 빌드해서 `tools\c_bench.ps1`로 재고 가장 빠른 것을 고름. 기본 구조(분할 없음)가 더 빠른 카테고리도 있음 (보고서 부록 E). 우리가 쓴 자동 측정 스크립트는 `board\run_autotune.ps1`임.
 
 - 우리 측정값은 `reference_results\`에 있음 (`summary_final.csv`, `autotune_best.csv`, `final_models.csv` 등).
+
+<br>
 
 ## 7. 적용 가이드
 
@@ -240,6 +256,8 @@ baseline의 속도(이미지당 지연)는 `board\run_full_default2.ps1`에서 `
 
 - 수동 방열판이나 더 큰 방열 구조에서의 거동은 측정하지 않음.
 
+<br>
+
 ## 8. 속도 측정 조건
 
 속도는 아래 조건에서만 비교할 수 있음. 우리 보고서의 값은 이 조건에서 얻은 것임.
@@ -262,6 +280,8 @@ ssh <user>@<board-ip> "sudo bash ~/npu_test/npu_perf.sh restore"
 
 - C 파이프라인은 기본으로 big core(CPU 4~7)에 고정됨. 바꾸려면 환경 변수 `PIN_CPUS`를 줌 (9장).
 
+<br>
+
 ## 9. 선택 기능
 
 `board/c_api/patchcore_rt.c`가 읽는 환경 변수임.
@@ -277,6 +297,8 @@ ssh <user>@<board-ip> "sudo bash ~/npu_test/npu_perf.sh restore"
 </div>
 
 예: `ssh <board> "cd ~/npu_test/c_api && TOPK=10 ./patchcore_rt bench ..."`. 정확도에 미치는 영향은 `reference_results\topk_sweep.csv`, `variants_threshold.csv`에 있음.
+
+<br>
 
 ## 10. 자주 겪는 문제
 
@@ -294,6 +316,8 @@ ssh <user>@<board-ip> "sudo bash ~/npu_test/npu_perf.sh restore"
 | 팬을 껐는데 돎 | `fan.sh off`를 쓰지 않았음. `sudo bash ~/npu_test/fan.sh off`를 실행함 |
 
 </div>
+
+<br>
 
 ## 11. 검증 상태
 

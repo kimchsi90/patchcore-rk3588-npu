@@ -1,0 +1,4 @@
+fp32, input 256 / 384 ch / coreset 1%, 20 categories, 2026-10-30 (patchcore/accuracy_study.py with CORESET_SEED / PROJ_SEED)
+coreset seed 0-4 (projection seed 1):  image_max AD sd 0.0018 (0.9806-0.9850), LOCO sd 0.0066 (0.8816-0.8974); image_top10 AD sd 0.0009, LOCO sd 0.0042; pixel_s4 AD sd 0.0003, LOCO sd 0.0014
+projection seed 1-5 (coreset seed 0):  image_max AD sd 0.0022 (0.9796-0.9841), LOCO sd 0.0049 (0.8816-0.8932); image_top10 AD sd 0.0011, LOCO sd 0.0038; pixel_s4 AD sd 0.0004, LOCO sd 0.0007
+per-category sd of image_max over 9 runs: toothbrush 0.0236 (0.8722-0.9472), screw_bag 0.0178 (0.8609-0.9236), pushpins 0.0173 (0.804-0.8644), breakfast_box 0.0132, pill 0.0126, screw 0.0082; median 0.0035, mean 0.0064

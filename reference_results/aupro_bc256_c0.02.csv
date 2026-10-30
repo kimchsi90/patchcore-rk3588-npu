@@ -1,0 +1,5 @@
+category,group,label,sigma,pixel_auroc,aupro
+capsule,AD,bc256-c0.02-normal,4.0,0.9868,0.9085
+screw,AD,bc256-c0.02-normal,4.0,0.9756,0.8870
+toothbrush,AD,bc256-c0.02-normal,4.0,0.9817,0.7405
+pushpins,LOCO,bc256-c0.02-normal,4.0,0.9543,0.7573

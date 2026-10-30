@@ -1,0 +1,19 @@
+23:21:48 session start
+23:23:04 C pushpins bc0.02 perf r1 gov=performance fps=122.0 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=136 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:24:25 C pushpins bc0.02 perf r2 gov=performance fps=122.0 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=136 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:25:42 C screw bc0.02 perf r1 gov=performance fps=127.7 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=131 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:26:59 C screw bc0.02 perf r2 gov=performance fps=127.5 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=131 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:28:10 C capsule bc0.02 perf r1 gov=performance fps=140.5 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=118 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:29:21 C capsule bc0.02 perf r2 gov=performance fps=140.6 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=118 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:30:23 C toothbrush bc0.02 perf r1 gov=performance fps=161.2 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=104 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:31:25 C toothbrush bc0.02 perf r2 gov=performance fps=161.2 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=104 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:32:56 C pushpins bc0.03 perf r1 gov=performance fps=106.7 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=156 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:34:28 C pushpins bc0.03 perf r2 gov=performance fps=106.7 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=156 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:35:54 C screw bc0.03 perf r1 gov=performance fps=113.4 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=147 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:37:21 C screw bc0.03 perf r2 gov=performance fps=113.4 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=147 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:38:37 C capsule bc0.03 perf r1 gov=performance fps=129.1 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=128 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:39:54 C capsule bc0.03 perf r2 gov=performance fps=129.1 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=128 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:40:57 C toothbrush bc0.03 perf r1 gov=performance fps=156.9 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=107 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:42:01 C toothbrush bc0.03 perf r2 gov=performance fps=157.1 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=106 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:42:01 all measurements done
+23:42:02 session ended, fan off, governors restored

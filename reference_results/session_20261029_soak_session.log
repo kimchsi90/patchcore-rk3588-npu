@@ -1,0 +1,9 @@
+11:01:30 session start
+12:58:08 K bottle soak256 r1 gov=performance fps=154.4 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=12682 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+14:54:45 K bottle soak256 r2 gov=performance fps=154.4 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=12675 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+16:51:35 K bottle soak256 r3 gov=performance fps=154.1 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=12697 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+18:58:31 K pushpins soak256 r1 gov=performance fps=141.8 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=13750 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+21:05:20 K pushpins soak256 r2 gov=performance fps=142.1 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=13730 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:12:31 K pushpins soak256 r3 gov=performance fps=141.6 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=13770 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+23:12:31 all measurements done
+23:12:32 session ended, fan off, governors restored

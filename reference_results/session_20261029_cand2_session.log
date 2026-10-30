@@ -1,0 +1,9 @@
+17:53:18 session start
+17:54:19 C metal_nut g256k275 perf r1 gov=performance fps=153.1 npu_min=1000 ddr_min=2112 tmax=61C fan_on=1 n=110 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+17:55:24 C metal_nut g256k275 perf r2 gov=performance fps=153.2 npu_min=1000 ddr_min=2112 tmax=63C fan_on=1 n=109 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+17:56:29 C metal_nut g256k420 perf r1 gov=performance fps=153.1 npu_min=1000 ddr_min=2112 tmax=64C fan_on=1 n=109 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+17:57:34 C metal_nut g256k420 perf r2 gov=performance fps=153.4 npu_min=1000 ddr_min=2112 tmax=63C fan_on=1 n=109 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+17:58:39 C metal_nut g256k550 perf r1 gov=performance fps=154.6 npu_min=1000 ddr_min=2112 tmax=64C fan_on=1 n=108 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+17:59:44 C metal_nut g256k550 perf r2 gov=performance fps=154.7 npu_min=1000 ddr_min=2112 tmax=64C fan_on=1 n=108 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+17:59:44 all measurements done
+17:59:45 session ended, fan off, governors restored

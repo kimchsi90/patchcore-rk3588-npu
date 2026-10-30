@@ -1,0 +1,163 @@
+10:25:24 session start
+10:26:10 S bottle 1pct perf r1 gov=performance fps=203.6 npu_min=1000 ddr_min=2112 tmax=62C fan_on=1 n=82 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:27:04 S bottle 2pct perf r1 gov=performance fps=188.4 npu_min=1000 ddr_min=2112 tmax=65C fan_on=1 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:27:55 S bottle 1pct perf r2 gov=performance fps=203.3 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=82 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:28:49 S bottle 2pct perf r2 gov=performance fps=188.8 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:29:40 S bottle 1pct ondemand r1 gov=ondemand fps=200.8 npu_min=1000 ddr_min=2112 tmax=65C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+10:30:35 S bottle 2pct ondemand r1 gov=ondemand fps=185.6 npu_min=1000 ddr_min=2112 tmax=64C fan_on=1 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+10:31:25 S bottle 1pct topk10 perf r1 gov=performance fps=203.3 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=82 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:32:16 S bottle 1pct sigma8 perf r1 gov=performance fps=202.9 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=82 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:33:10 S breakfast_box 1pct perf r1 gov=performance fps=189.4 npu_min=1000 ddr_min=2112 tmax=74C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:34:09 S breakfast_box 2pct perf r1 gov=performance fps=170.5 npu_min=1000 ddr_min=2112 tmax=75C fan_on=1 n=97 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:35:03 S breakfast_box 1pct perf r2 gov=performance fps=189.8 npu_min=1000 ddr_min=2112 tmax=75C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:36:02 S breakfast_box 2pct perf r2 gov=performance fps=170.6 npu_min=1000 ddr_min=2112 tmax=75C fan_on=1 n=97 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:36:58 S breakfast_box 1pct ondemand r1 gov=ondemand fps=182.3 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=91 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+10:37:59 S breakfast_box 2pct ondemand r1 gov=ondemand fps=165.3 npu_min=1000 ddr_min=2112 tmax=75C fan_on=1 n=100 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+10:38:52 S breakfast_box 1pct topk10 perf r1 gov=performance fps=189.9 npu_min=1000 ddr_min=2112 tmax=75C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:39:52 S breakfast_box 1pct sigma8 perf r1 gov=performance fps=168.4 npu_min=1000 ddr_min=2112 tmax=75C fan_on=1 n=99 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:40:48 S cable 1pct perf r1 gov=performance fps=200.5 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:41:43 S cable 2pct perf r1 gov=performance fps=186.5 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:42:34 S cable 1pct perf r2 gov=performance fps=200.5 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:43:29 S cable 2pct perf r2 gov=performance fps=186.4 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:44:20 S cable 1pct ondemand r1 gov=ondemand fps=198.2 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+10:45:16 S cable 2pct ondemand r1 gov=ondemand fps=184.3 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+10:46:07 S cable 1pct topk10 perf r1 gov=performance fps=200.6 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:46:58 S cable 1pct sigma8 perf r1 gov=performance fps=199.5 npu_min=1000 ddr_min=2112 tmax=74C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:47:49 S capsule 1pct perf r1 gov=performance fps=202.5 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:48:43 S capsule 2pct perf r1 gov=performance fps=186.7 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:49:34 S capsule 1pct perf r2 gov=performance fps=202.4 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:50:29 S capsule 2pct perf r2 gov=performance fps=186.8 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:51:20 S capsule 1pct ondemand r1 gov=ondemand fps=200.6 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+10:52:15 S capsule 2pct ondemand r1 gov=ondemand fps=184.6 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+10:53:06 S capsule 1pct topk10 perf r1 gov=performance fps=202.3 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:53:57 S capsule 1pct sigma8 perf r1 gov=performance fps=201.0 npu_min=1000 ddr_min=2112 tmax=74C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:54:48 S carpet 1pct perf r1 gov=performance fps=198.0 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:55:45 S carpet 2pct perf r1 gov=performance fps=179.3 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=93 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:56:37 S carpet 1pct perf r2 gov=performance fps=198.3 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:57:33 S carpet 2pct perf r2 gov=performance fps=179.3 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=93 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+10:58:25 S carpet 1pct ondemand r1 gov=ondemand fps=196.4 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=85 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+10:59:23 S carpet 2pct ondemand r1 gov=ondemand fps=177.2 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=94 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:00:14 S carpet 1pct topk10 perf r1 gov=performance fps=198.4 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:01:07 S carpet 1pct sigma8 perf r1 gov=performance fps=196.1 npu_min=1000 ddr_min=2112 tmax=75C fan_on=1 n=85 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:01:58 S grid 1pct perf r1 gov=performance fps=199.5 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:02:54 S grid 2pct perf r1 gov=performance fps=181.6 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=92 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:03:45 S grid 1pct perf r2 gov=performance fps=199.5 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:04:41 S grid 2pct perf r2 gov=performance fps=181.1 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=92 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:05:33 S grid 1pct ondemand r1 gov=ondemand fps=196.6 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:06:30 S grid 2pct ondemand r1 gov=ondemand fps=179.1 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=93 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:07:22 S grid 1pct topk10 perf r1 gov=performance fps=199.4 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:08:14 S grid 1pct sigma8 perf r1 gov=performance fps=197.2 npu_min=1000 ddr_min=2112 tmax=74C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:09:07 S hazelnut 1pct perf r1 gov=performance fps=189.3 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:10:08 S hazelnut 2pct perf r1 gov=performance fps=167.0 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=100 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:11:02 S hazelnut 1pct perf r2 gov=performance fps=189.3 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:12:02 S hazelnut 2pct perf r2 gov=performance fps=167.3 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=100 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:12:56 S hazelnut 1pct ondemand r1 gov=ondemand fps=186.9 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:13:57 S hazelnut 2pct ondemand r1 gov=ondemand fps=165.2 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=100 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:14:51 S hazelnut 1pct topk10 perf r1 gov=performance fps=189.5 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:15:45 S hazelnut 1pct sigma8 perf r1 gov=performance fps=188.2 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:16:38 S juice_bottle 1pct perf r1 gov=performance fps=192.8 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=86 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:17:37 S juice_bottle 2pct perf r1 gov=performance fps=172.7 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=96 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:18:30 S juice_bottle 1pct perf r2 gov=performance fps=192.8 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=87 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:19:28 S juice_bottle 2pct perf r2 gov=performance fps=172.8 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=96 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:20:22 S juice_bottle 1pct ondemand r1 gov=ondemand fps=189.6 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=87 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:21:22 S juice_bottle 2pct ondemand r1 gov=ondemand fps=170.0 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=98 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:22:15 S juice_bottle 1pct topk10 perf r1 gov=performance fps=192.6 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=86 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:23:11 S juice_bottle 1pct sigma8 perf r1 gov=performance fps=181.6 npu_min=1000 ddr_min=2112 tmax=75C fan_on=1 n=92 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:24:02 S leather 1pct perf r1 gov=performance fps=201.3 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:24:57 S leather 2pct perf r1 gov=performance fps=183.1 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=91 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:25:48 S leather 1pct perf r2 gov=performance fps=201.4 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:26:44 S leather 2pct perf r2 gov=performance fps=182.9 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=91 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:27:35 S leather 1pct ondemand r1 gov=ondemand fps=198.7 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:28:31 S leather 2pct ondemand r1 gov=ondemand fps=181.3 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=92 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:29:22 S leather 1pct topk10 perf r1 gov=performance fps=201.4 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:30:14 S leather 1pct sigma8 perf r1 gov=performance fps=198.8 npu_min=1000 ddr_min=2112 tmax=74C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:30:19 S metal_nut 1pct perf r1 gov=performance  npu_min=0 ddr_min=0 tmax=0C fan_on= n=0 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:31:13 S metal_nut 2pct perf r1 gov=performance fps=187.3 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:31:19 S metal_nut 1pct perf r2 gov=performance  npu_min=0 ddr_min=0 tmax=0C fan_on= n=0 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:32:08 S metal_nut 2pct perf r2 gov=performance fps=187.4 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:32:13 S metal_nut 1pct ondemand r1 gov=ondemand  npu_min=0 ddr_min=0 tmax=0C fan_on= n=0 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:33:04 S metal_nut 2pct ondemand r1 gov=ondemand fps=183.6 npu_min=1000 ddr_min=2112 tmax=63C fan_on=1 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:33:09 S metal_nut 1pct topk10 perf r1 gov=performance  npu_min=0 ddr_min=0 tmax=0C fan_on= n=0 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:33:09 S metal_nut 1pct sigma8 perf r1 gov=performance  npu_min=0 ddr_min=0 tmax=0C fan_on= n=0 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:33:55 S pill 1pct perf r1 gov=performance fps=199.6 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:34:51 S pill 2pct perf r1 gov=performance fps=181.8 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=92 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:35:42 S pill 1pct perf r2 gov=performance fps=200.1 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:36:38 S pill 2pct perf r2 gov=performance fps=182.1 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=92 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:37:30 S pill 1pct ondemand r1 gov=ondemand fps=197.4 npu_min=1000 ddr_min=2112 tmax=64C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:38:27 S pill 2pct ondemand r1 gov=ondemand fps=177.7 npu_min=1000 ddr_min=2112 tmax=63C fan_on=1 n=93 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:39:13 S pill 1pct topk10 perf r1 gov=performance fps=200.0 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:40:05 S pill 1pct sigma8 perf r1 gov=performance fps=199.8 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:40:59 S pushpins 1pct perf r1 gov=performance fps=189.5 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:41:58 S pushpins 2pct perf r1 gov=performance fps=169.8 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=98 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:42:52 S pushpins 1pct perf r2 gov=performance fps=189.7 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:43:51 S pushpins 2pct perf r2 gov=performance fps=169.8 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=98 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:44:46 S pushpins 1pct ondemand r1 gov=ondemand fps=187.3 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:45:46 S pushpins 2pct ondemand r1 gov=ondemand fps=167.5 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=99 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:46:40 S pushpins 1pct topk10 perf r1 gov=performance fps=189.7 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:47:36 S pushpins 1pct sigma8 perf r1 gov=performance fps=179.5 npu_min=1000 ddr_min=2112 tmax=75C fan_on=1 n=93 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:48:29 S screw 1pct perf r1 gov=performance fps=194.3 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=86 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:49:27 S screw 2pct perf r1 gov=performance fps=175.5 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=95 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:50:19 S screw 1pct perf r2 gov=performance fps=194.3 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=86 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:51:17 S screw 2pct perf r2 gov=performance fps=175.5 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=95 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:52:10 S screw 1pct ondemand r1 gov=ondemand fps=191.7 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=87 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:53:09 S screw 2pct ondemand r1 gov=ondemand fps=173.0 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=96 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+11:54:01 S screw 1pct topk10 perf r1 gov=performance fps=194.4 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=86 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:54:54 S screw 1pct sigma8 perf r1 gov=performance fps=193.3 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=86 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:55:48 S screw_bag 1pct perf r1 gov=performance fps=190.5 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=87 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:56:47 S screw_bag 2pct perf r1 gov=performance fps=170.4 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=98 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:57:41 S screw_bag 1pct perf r2 gov=performance fps=190.7 npu_min=1000 ddr_min=2112 tmax=74C fan_on=1 n=87 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:58:40 S screw_bag 2pct perf r2 gov=performance fps=170.4 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=98 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+11:59:34 S screw_bag 1pct ondemand r1 gov=ondemand fps=187.2 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:00:35 S screw_bag 2pct ondemand r1 gov=ondemand fps=167.3 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=99 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:01:28 S screw_bag 1pct topk10 perf r1 gov=performance fps=190.4 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:02:26 S screw_bag 1pct sigma8 perf r1 gov=performance fps=176.2 npu_min=1000 ddr_min=2112 tmax=74C fan_on=1 n=95 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:03:19 S splicing_connectors 1pct perf r1 gov=performance fps=191.1 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:04:18 S splicing_connectors 2pct perf r1 gov=performance fps=171.2 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=97 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:05:11 S splicing_connectors 1pct perf r2 gov=performance fps=191.2 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=87 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:06:10 S splicing_connectors 2pct perf r2 gov=performance fps=171.1 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=97 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:07:05 S splicing_connectors 1pct ondemand r1 gov=ondemand fps=188.8 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:08:04 S splicing_connectors 2pct ondemand r1 gov=ondemand fps=168.7 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=98 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:08:58 S splicing_connectors 1pct topk10 perf r1 gov=performance fps=191.0 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=87 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:09:52 S splicing_connectors 1pct sigma8 perf r1 gov=performance fps=187.8 npu_min=1000 ddr_min=2112 tmax=74C fan_on=1 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:10:43 S tile 1pct perf r1 gov=performance fps=201.9 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:11:38 S tile 2pct perf r1 gov=performance fps=186.5 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:12:28 S tile 1pct perf r2 gov=performance fps=201.9 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:13:23 S tile 2pct perf r2 gov=performance fps=186.5 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:14:14 S tile 1pct ondemand r1 gov=ondemand fps=199.5 npu_min=1000 ddr_min=2112 tmax=65C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:15:10 S tile 2pct ondemand r1 gov=ondemand fps=183.3 npu_min=1000 ddr_min=2112 tmax=65C fan_on=1 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:16:01 S tile 1pct topk10 perf r1 gov=performance fps=201.9 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:16:52 S tile 1pct sigma8 perf r1 gov=performance fps=201.5 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:16:57 S toothbrush 1pct perf r1 gov=performance  npu_min=0 ddr_min=0 tmax=0C fan_on= n=0 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:17:42 S toothbrush 2pct perf r1 gov=performance fps=207.8 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=81 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:17:47 S toothbrush 1pct perf r2 gov=performance  npu_min=0 ddr_min=0 tmax=0C fan_on= n=0 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:18:31 S toothbrush 2pct perf r2 gov=performance fps=207.8 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=81 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:18:36 S toothbrush 1pct ondemand r1 gov=ondemand  npu_min=0 ddr_min=0 tmax=0C fan_on= n=0 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:19:21 S toothbrush 2pct ondemand r1 gov=ondemand fps=205.2 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=81 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:19:27 S toothbrush 1pct topk10 perf r1 gov=performance  npu_min=0 ddr_min=0 tmax=0C fan_on= n=0 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:19:27 S toothbrush 1pct sigma8 perf r1 gov=performance  npu_min=0 ddr_min=0 tmax=0C fan_on= n=0 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:20:13 S transistor 1pct perf r1 gov=performance fps=202.4 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:21:07 S transistor 2pct perf r1 gov=performance fps=187.8 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:21:58 S transistor 1pct perf r2 gov=performance fps=202.4 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:22:52 S transistor 2pct perf r2 gov=performance fps=187.8 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=89 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:23:43 S transistor 1pct ondemand r1 gov=ondemand fps=200.4 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:24:38 S transistor 2pct ondemand r1 gov=ondemand fps=185.5 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:25:29 S transistor 1pct topk10 perf r1 gov=performance fps=202.6 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=82 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:26:20 S transistor 1pct sigma8 perf r1 gov=performance fps=200.9 npu_min=1000 ddr_min=2112 tmax=74C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:27:11 S wood 1pct perf r1 gov=performance fps=200.5 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:28:06 S wood 2pct perf r1 gov=performance fps=183.4 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=91 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:28:58 S wood 1pct perf r2 gov=performance fps=200.4 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:29:53 S wood 2pct perf r2 gov=performance fps=183.3 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=91 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:30:45 S wood 1pct ondemand r1 gov=ondemand fps=198.2 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:31:41 S wood 2pct ondemand r1 gov=ondemand fps=180.8 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=92 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:32:32 S wood 1pct topk10 perf r1 gov=performance fps=200.5 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:33:24 S wood 1pct sigma8 perf r1 gov=performance fps=198.7 npu_min=1000 ddr_min=2112 tmax=74C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:34:15 S zipper 1pct perf r1 gov=performance fps=201.3 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:35:10 S zipper 2pct perf r1 gov=performance fps=185.1 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:36:01 S zipper 1pct perf r2 gov=performance fps=201.4 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:36:56 S zipper 2pct perf r2 gov=performance fps=185.1 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:37:47 S zipper 1pct ondemand r1 gov=ondemand fps=198.5 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:38:43 S zipper 2pct ondemand r1 gov=ondemand fps=182.8 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=91 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+12:39:34 S zipper 1pct topk10 perf r1 gov=performance fps=201.5 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:40:25 S zipper 1pct sigma8 perf r1 gov=performance fps=199.5 npu_min=1000 ddr_min=2112 tmax=74C fan_on=1 n=84 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:40:25 all measurements done
+12:40:26 session ended, fan off, governors restored

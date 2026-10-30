@@ -1,0 +1,13 @@
+13:58:06 session start
+13:58:51 S metal_nut 1pct perf r1 gov=performance fps=203.4 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=81 cpu4_khz=2352000 cpu6_khz=2256000 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:59:42 S metal_nut 1pct perf r2 gov=performance fps=203.1 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=81 cpu4_khz=2352000 cpu6_khz=2256000 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+14:00:33 S metal_nut 1pct ondemand r1 gov=ondemand fps=201.0 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=82 cpu4_khz=408000 cpu6_khz=1800000 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+14:01:24 S metal_nut 1pct topk10 perf r1 gov=performance fps=203.1 npu_min=1000 ddr_min=2112 tmax=75C fan_on=1 n=81 cpu4_khz=2352000 cpu6_khz=2256000 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+14:02:18 S metal_nut 1pct sigma8 perf r1 gov=performance fps=188.2 npu_min=1000 ddr_min=2112 tmax=76C fan_on=1 n=88 cpu4_khz=2352000 cpu6_khz=2256000 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+14:03:06 S toothbrush 1pct perf r1 gov=performance fps=213.7 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=78 cpu4_khz=2352000 cpu6_khz=2256000 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+14:03:54 S toothbrush 1pct perf r2 gov=performance fps=213.7 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=78 cpu4_khz=2352000 cpu6_khz=2256000 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+14:04:43 S toothbrush 1pct ondemand r1 gov=ondemand fps=210.5 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=79 cpu4_khz=408000 cpu6_khz=1200000 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=ondemand cpu4_gov=ondemand
+14:05:32 S toothbrush 1pct topk10 perf r1 gov=performance fps=213.9 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=78 cpu4_khz=2352000 cpu6_khz=2256000 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+14:06:22 S toothbrush 1pct sigma8 perf r1 gov=performance fps=202.5 npu_min=1000 ddr_min=2112 tmax=73C fan_on=1 n=83 cpu4_khz=2352000 cpu6_khz=2256000 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+14:06:22 all measurements done
+14:06:23 session ended, fan off, governors restored

@@ -1,0 +1,45 @@
+12:40:39 session start
+12:41:25 Q bottle ref-s224-d384-r0.01 perf r1 gov=performance fps=203.6 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=82 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:42:15 Q bottle ref-s224-d384-r0.01 perf r2 gov=performance fps=203.5 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=82 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:43:20 Q bottle s224-d384-r0.05 perf r1 gov=performance fps=155.9 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=107 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:44:24 Q bottle s224-d384-r0.05 perf r2 gov=performance fps=156.0 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=107 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:45:18 Q bottle s224-d768-r0.01 perf r1 gov=performance fps=186.8 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:46:13 Q bottle s224-d768-r0.01 perf r2 gov=performance fps=187.1 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=90 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:47:31 Q bottle s224-d768-r0.05 perf r1 gov=performance fps=125.5 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=134 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:48:50 Q bottle s224-d768-r0.05 perf r2 gov=performance fps=125.5 npu_min=1000 ddr_min=2112 tmax=65C fan_on=1 n=134 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:49:55 Q bottle s256-d384-r0.01 perf r1 gov=performance fps=154.4 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=109 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:50:59 Q bottle s256-d384-r0.01 perf r2 gov=performance fps=154.4 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=109 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:52:28 Q bottle s256-d384-r0.05 perf r1 gov=performance fps=110.0 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=152 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:53:57 Q bottle s256-d384-r0.05 perf r2 gov=performance fps=110.0 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=151 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:55:48 Q bottle s256-d768-r0.05 perf r1 gov=performance fps=87.2 npu_min=1000 ddr_min=2112 tmax=64C fan_on=1 n=192 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:57:39 Q bottle s256-d768-r0.05 perf r2 gov=performance fps=87.2 npu_min=1000 ddr_min=2112 tmax=64C fan_on=1 n=192 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:58:31 Q screw ref-s224-d384-r0.01 perf r1 gov=performance fps=194.3 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=86 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+12:59:24 Q screw ref-s224-d384-r0.01 perf r2 gov=performance fps=194.3 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=86 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:00:38 Q screw s224-d384-r0.05 perf r1 gov=performance fps=134.3 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=124 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:01:51 Q screw s224-d384-r0.05 perf r2 gov=performance fps=134.3 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=124 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:02:50 Q screw s224-d768-r0.01 perf r1 gov=performance fps=173.7 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=97 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:03:48 Q screw s224-d768-r0.01 perf r2 gov=performance fps=173.8 npu_min=1000 ddr_min=2112 tmax=69C fan_on=1 n=96 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:05:23 Q screw s224-d768-r0.05 perf r1 gov=performance fps=102.7 npu_min=1000 ddr_min=2112 tmax=65C fan_on=1 n=163 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:06:57 Q screw s224-d768-r0.05 perf r2 gov=performance fps=102.6 npu_min=1000 ddr_min=2112 tmax=64C fan_on=1 n=163 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:08:06 Q screw s256-d384-r0.01 perf r1 gov=performance fps=145.3 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=115 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:09:14 Q screw s256-d384-r0.01 perf r2 gov=performance fps=145.5 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=115 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:11:00 Q screw s256-d384-r0.05 perf r1 gov=performance fps=91.4 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=182 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:12:46 Q screw s256-d384-r0.05 perf r2 gov=performance fps=91.5 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=182 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:15:04 Q screw s256-d768-r0.05 perf r1 gov=performance fps=69.2 npu_min=1000 ddr_min=2112 tmax=63C fan_on=1 n=241 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:17:22 Q screw s256-d768-r0.05 perf r2 gov=performance fps=69.3 npu_min=1000 ddr_min=2112 tmax=63C fan_on=1 n=241 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:18:16 Q pushpins ref-s224-d384-r0.01 perf r1 gov=performance fps=189.7 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:19:10 Q pushpins ref-s224-d384-r0.01 perf r2 gov=performance fps=189.8 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=88 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:20:28 Q pushpins s224-d384-r0.05 perf r1 gov=performance fps=126.0 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=132 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:21:46 Q pushpins s224-d384-r0.05 perf r2 gov=performance fps=125.9 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=132 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:22:47 Q pushpins s224-d768-r0.01 perf r1 gov=performance fps=167.5 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=100 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:23:47 Q pushpins s224-d768-r0.01 perf r2 gov=performance fps=167.5 npu_min=1000 ddr_min=2112 tmax=72C fan_on=1 n=100 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:25:29 Q pushpins s224-d768-r0.05 perf r1 gov=performance fps=94.9 npu_min=1000 ddr_min=2112 tmax=67C fan_on=1 n=176 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:27:11 Q pushpins s224-d768-r0.05 perf r2 gov=performance fps=95.0 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=176 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:28:21 Q pushpins s256-d384-r0.01 perf r1 gov=performance fps=142.3 npu_min=1000 ddr_min=2112 tmax=70C fan_on=1 n=117 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:29:31 Q pushpins s256-d384-r0.01 perf r2 gov=performance fps=142.4 npu_min=1000 ddr_min=2112 tmax=71C fan_on=1 n=117 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:31:24 Q pushpins s256-d384-r0.05 perf r1 gov=performance fps=84.8 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=195 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:33:18 Q pushpins s256-d384-r0.05 perf r2 gov=performance fps=84.9 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=195 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:35:48 Q pushpins s256-d768-r0.05 perf r1 gov=performance fps=63.6 npu_min=1000 ddr_min=2112 tmax=65C fan_on=1 n=262 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:38:18 Q pushpins s256-d768-r0.05 perf r2 gov=performance fps=63.6 npu_min=1000 ddr_min=2112 tmax=65C fan_on=1 n=262 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+13:38:18 all measurements done
+13:38:19 session ended, fan off, governors restored

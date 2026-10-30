@@ -22,6 +22,8 @@
 
 - [docs/PER_CATEGORY_KR.md](docs/PER_CATEGORY_KR.md): 카테고리 20개의 속도와 정확도를 baseline과 나란히 놓은 표.
 
+- 입력 256 구성(속도 여유를 정확도에 쓴 최종 권고)은 보고서의 [8절](docs/NPU_REPORT_KR.md)과 부록 M에 있음. 20개 카테고리 평균 149.7 FPS(최저 141.4)이고 image AUROC는 AD 0.9805, LOCO 0.9037임(상위 10개 평균).
+
 - [reference_results/](reference_results/): 측정 원본 CSV와 로그. 요약은 `summary_final.csv`, 카테고리별 `Conv` 분할은 `autotune_best.csv`임.
 
 - 보드가 있으면 [4장](#4-보드-준비와-빠른-검증)의 빠른 검증(몇 분)으로 bottle 최적화 모델의 처리량을 직접 확인할 수 있음.
@@ -238,6 +240,8 @@ pwsh rknn\build_final_models.ps1                                    # 20개 카�
 pwsh rknn\build_final_models.ps1 -CategoryList "bottle,cable" -Algo normal   # 일부만, 빠른 확인 (카테고리당 약 35초)
 ```
 
+- 입력 256 구성의 모델은 `pwsh rknn\build_final_models.ps1 -Size 256 -KFile reference_results\autotune_best_256.csv`로 만듦. 데이터 준비는 `work\<카테고리>_256`에 해 둠. 이 구성은 이 사본에서 다시 빌드하지 않았음.
+
 - 카테고리별 `Conv` 분할(K)은 `reference_results\autotune_best.csv`에서 읽음. metal_nut와 toothbrush는 분할하지 않는 쪽(`pf`)이 빨라서 `-K 0`으로 빌드함.
 
 - 결과 모델은 `work\<카테고리>_224\`에 생김. 분할한 모델은 `..._rmax_pf_c<K>r_int8_<알고리즘>.rknn`, 분할하지 않은 모델은 `..._rmax_pf_int8_<알고리즘>.rknn`임.
@@ -363,6 +367,7 @@ ssh <user>@<board-ip> "sudo bash ~/npu_test/npu_perf.sh restore"
 | bottle: 데이터 준비, 학습, anomalib 기본 내보내기와 RKNN 기본 변환, 보드 정확도 | 실행해서 확인함 (image 1.0000 / pixel 0.9854, 기록과 같음) |
 | bottle: 최적화 모델 빌드(`normal`), 보드 정확도, C 벤치 | 실행해서 확인함 (image 1.0000 / pixel 0.9834, 202.1 FPS) |
 | bottle: `mmse` 빌드와 보드 정확도 | 실행해서 확인함 (변환 약 42분, image 1.0000 / pixel 0.9824, 기록과 같음. 변환 결과 파일의 해시는 번들 모델과 다름) |
+| 입력 256 구성의 빌드(`-Size 256`)와 20개 카테고리 측정 | 이 사본에서는 실행하지 않음. 원본에서는 20개 카테고리 모두 실행했음 (속도는 `normal` 모델, 정확도는 `mmse` 모델) |
 | `download_mvtec.py`, LOCO 경로(`prep_loco.py`, `train_loco.py`), 카테고리 여러 개 한꺼번에 실행 | 이 사본에서는 실행하지 않음. 원본 저장소에서는 같은 코드로 실행했음 |
 | baseline 속도 측정(`-AccuracyOnly` 없이), `speed_session.sh`, `run_autotune.ps1` | 이 사본에서는 실행하지 않음. 원본에서는 실행했음 |
 | 패키지 설치 명령(`uv pip install ...`) | 이 사본에서는 실행하지 않음. 버전은 실제 환경에서 뽑은 것임 |

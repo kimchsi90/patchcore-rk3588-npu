@@ -1,0 +1,15 @@
+18:02:10 session start
+18:02:55 M bottle A nopost r1 gov=performance fps=203.9 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=82 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+18:04:06 M bottle MAP nopost r1 gov=performance fps=140.3 npu_min=1000 ddr_min=2112 tmax=61C fan_on=1 n=119 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+18:04:52 M bottle C nopost r1 gov=performance fps=204.2 npu_min=1000 ddr_min=2112 tmax=61C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+18:05:42 M bottle C full r1 gov=performance fps=203.8 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=82 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+18:06:32 M bottle A nopost r2 gov=performance fps=203.8 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=81 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+18:07:43 M bottle MAP nopost r2 gov=performance fps=140.4 npu_min=1000 ddr_min=2112 tmax=61C fan_on=1 n=119 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+18:08:28 M bottle C nopost r2 gov=performance fps=203.7 npu_min=1000 ddr_min=2112 tmax=61C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+18:09:19 M bottle C full r2 gov=performance fps=203.2 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+18:10:09 M bottle A nopost r3 gov=performance fps=204.0 npu_min=1000 ddr_min=2112 tmax=68C fan_on=1 n=81 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+18:11:20 M bottle MAP nopost r3 gov=performance fps=140.1 npu_min=1000 ddr_min=2112 tmax=61C fan_on=1 n=119 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+18:12:10 M bottle C nopost r3 gov=performance fps=204.0 npu_min=1000 ddr_min=2112 tmax=61C fan_on=1 n=83 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+18:13:01 M bottle C full r3 gov=performance fps=203.8 npu_min=1000 ddr_min=2112 tmax=66C fan_on=1 n=82 cool=0 npu_gov=performance ddr_gov=performance cpu0_gov=performance cpu4_gov=performance
+18:13:01 all measurements done
+18:13:02 session ended, fan off, governors restored

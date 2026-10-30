@@ -4,7 +4,7 @@ Usage: python accuracy_study.py <tag> <backbone.onnx> <size> <configs> <cat1> [c
 configs: comma list of dim:ratio (dim 0 = no projection, 1536 ch), e.g. 384:0.01,384:0.05,0:0.1
 Needs work/<cat>_<size>/{test,test_masks,test_labels.csv} (export/prep_data.py, export/prep_loco.py).
 The coreset is k-center greedy on the unprojected patches (seed 0), nested: the 1% bank is the first 1% of the 10% bank.
-The projection is a Gaussian random matrix (seed 1) like the NPU models. Same procedure as mvtec_sweep2.py, so dim 384, ratio 0.01 at size 224
+The projection is a Gaussian random matrix (seed 1) like the NPU models. Environment CORESET_SEED / PROJ_SEED change the two seeds (default 0 and 1). Same procedure as mvtec_sweep2.py, so dim 384, ratio 0.01 at size 224
 must reproduce results/mvtec_fp32_wrn50_224.csv.
 Host-side variants that cost no NPU time are evaluated from the same patch distances:
   image score: max patch distance (the deployed one), mean of the top 3 / 5 / 10 patches
@@ -12,6 +12,7 @@ Host-side variants that cost no NPU time are evaluated from the same patch dista
 Appends to results/accuracy_study_<tag>.csv.
 """
 import csv
+import os
 import sys
 import time
 from pathlib import Path
@@ -28,10 +29,10 @@ from torchvision.transforms import v2
 TAG, ONNX, SIZE, CONFIGS = sys.argv[1], Path(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
 CATS = sys.argv[5:]
 LOCO = {"breakfast_box", "juice_bottle", "pushpins", "screw_bag", "splicing_connectors"}
-ROOT_AD = Path(r"@@ROOT_WIN@@\datasets\mvtec_ad")
-ROOT_LOCO = Path(r"@@ROOT_WIN@@\datasets\mvtec_loco")
-WORKROOT = Path(r"@@ROOT_WIN@@\work")
-OUT = Path(rf"@@ROOT_WIN@@\results\accuracy_study_{TAG}.csv")
+ROOT_AD = Path(r"E:\npu_test\datasets\mvtec_ad")
+ROOT_LOCO = Path(r"E:\npu_test\datasets\mvtec_loco")
+WORKROOT = Path(r"E:\npu_test\work")
+OUT = Path(rf"E:\npu_test\results\accuracy_study_{TAG}.csv")
 MEAN = np.array([0.485, 0.456, 0.406], dtype=np.float32)
 STD = np.array([0.229, 0.224, 0.225], dtype=np.float32)
 SIGMAS = (2, 4, 6, 8)
@@ -55,7 +56,7 @@ def embed_all(sess, imgs) -> torch.Tensor:
     return torch.stack(out)
 
 
-def k_center_greedy(x: torch.Tensor, n: int, seed: int = 0) -> torch.Tensor:
+def k_center_greedy(x: torch.Tensor, n: int, seed: int = int(os.environ.get("CORESET_SEED", "0"))) -> torch.Tensor:
     g = torch.Generator(device="cpu").manual_seed(seed)
     z = x @ (torch.randn(x.shape[1], 128, generator=g).to(x.device) / np.sqrt(128))
     idx = [int(torch.randint(0, z.shape[0], (1,), generator=g))]
@@ -69,7 +70,7 @@ def k_center_greedy(x: torch.Tensor, n: int, seed: int = 0) -> torch.Tensor:
 def projection(d: int, c: int) -> torch.Tensor:
     if d == 0:
         return torch.eye(c, device=dev)
-    g = torch.Generator(device="cpu").manual_seed(1)
+    g = torch.Generator(device="cpu").manual_seed(int(os.environ.get("PROJ_SEED", "1")))
     return (torch.randn(c, d, generator=g) / np.sqrt(d)).to(dev)
 
 

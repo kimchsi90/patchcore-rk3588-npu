@@ -1,0 +1,4 @@
+category,group,label,sigma,pixel_auroc,aupro
+bottle,AD,p224-d768-c0.01-normal,4.0,0.9842,0.9285
+screw,AD,p224-d768-c0.01-normal,4.0,0.9528,0.8090
+pushpins,LOCO,p224-d768-c0.01-normal,4.0,0.9320,0.7024

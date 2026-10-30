@@ -1,0 +1,6 @@
+Runtime memory on the board, bottle, 2026-10-30 (board/mem_probe.sh, board/mem_hold.py). Caches dropped before each run; maximum over 8..45 s of the run.
+used_delta = growth of MemTotal - MemAvailable (everything the configuration needs, DMA memory included); dmabuf = growth of the dma-buf total (part of used, not additive); rss = summed process RSS.
+baseline_py_1proc_fp16_b2 used_delta_MB=931 dmabuf_delta_MB=560 rss_sum_MB=951
+opt224_py_6proc used_delta_MB=528 dmabuf_delta_MB=172 rss_sum_MB=671
+opt224_C_1proc_6threads used_delta_MB=106 dmabuf_delta_MB=46 rss_sum_MB=103
+opt256_C_1proc_6threads used_delta_MB=114 dmabuf_delta_MB=52 rss_sum_MB=110

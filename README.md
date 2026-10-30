@@ -22,7 +22,7 @@
 
 - [docs/PER_CATEGORY_KR.md](docs/PER_CATEGORY_KR.md): 카테고리 20개의 속도와 정확도를 baseline과 나란히 놓은 표.
 
-- 입력 256 구성(속도 여유를 정확도에 쓴 최종 권고)은 보고서의 [8절](docs/NPU_REPORT_KR.md)과 부록 M에 있음. 20개 카테고리 평균 149.7 FPS(최저 141.4)이고 image AUROC는 AD 0.9805, LOCO 0.9037임(상위 10개 평균).
+- 입력 256 구성(속도 여유를 정확도에 쓴 최종 권고)은 보고서의 [8절](docs/NPU_REPORT_KR.md)과 부록 M에 있음. 20개 카테고리 평균 149.7 FPS(최저 141.4)이고 image AUROC는 AD 0.9805, LOCO 0.9037임(상위 10개 평균). 위치 표시 지표 AUPRO는 baseline보다 AD -0.0128, LOCO -0.0187 낮음(보고서 7절, 부록 O).
 
 - [reference_results/](reference_results/): 측정 원본 CSV와 로그. 요약은 `summary_final.csv`, 카테고리별 `Conv` 분할은 `autotune_best.csv`임.
 
